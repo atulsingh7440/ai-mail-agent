@@ -295,4 +295,5 @@ Built as a portfolio project demonstrating full-stack AI product development.
 
 ## 📝 License
 
-MIT License — feel free to fork and build on it.
+MIT License — feel free to fork and build on it.#   a i - m a i l - a g e n t  
+ 
