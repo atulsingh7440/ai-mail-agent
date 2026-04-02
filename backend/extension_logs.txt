@@ -1,0 +1,208 @@
+Generate Clicked
+Extracting email data...
+Extracted body length: 956
+Generate Clicked
+Generate Clicked
+Generate Clicked
+Generate Clicked
+Generate Clicked
+Modify Clicked
+Voice Clicked
+Generate Clicked
+Voice Clicked
+Voice Clicked
+Generate Clicked
+Extracting email data...
+Extracted body length: 2696
+Voice Clicked
+Voice Clicked
+Voice Clicked
+Voice Clicked
+Voice Clicked
+Voice Clicked
+Generate Clicked
+Extracting email data...
+Extracted body length: 2696
+Generate Clicked
+Extracting email data...
+Extracted body length: 2696
+Generate Clicked
+Extracted body length: 854
+Extracting email data...
+Modify Clicked
+Extracting email data...
+Extracted body length: 854
+Voice Clicked
+Voice Clicked
+Voice Clicked
+Generate Clicked
+Extracting email data...
+Extracted body length: 854
+Generate Clicked
+Extracting email data...
+Extracted body length: 854
+Generate Clicked
+Extracting email data...
+Extracted body length: 854
+Modify Clicked
+Extracting email data...
+Extracted body length: 854
+Generate Clicked
+Modify Clicked
+Extracting email data...
+Extracted body length: 854
+Modify Clicked
+Generate Clicked
+Extracted body length: 854
+Extracting email data...
+Generate Clicked
+Extracting email data...
+Extracted body length: 854
+Extracting email data...
+Generate Clicked
+Extracted body length: 1251
+Voice Button Processed
+Voice Start Triggered
+Voice Error: no-speech
+Voice Button Processed
+Voice Stop Triggered
+Voice Button Processed
+Voice Start Triggered
+Voice Error: no-speech
+Voice Error: no-speech
+Voice Button Processed
+Voice Stop Triggered
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Generate Clicked
+Extracting email data...
+Extracted body length: 1251
+Modify Clicked
+Extracting email data...
+Extracted body length: 1251
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Generate Clicked
+Extracted body length: 2696
+Extracting email data...
+Generate Failed: This is an automated email that doesn't require a reply.
+Generate Clicked
+Extracting email data...
+Extracted body length: 2696
+Generate Failed: This is an automated email that doesn't require a reply.
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Final Voice: 
+Generate Clicked
+Extracting email data...
+Extracted body length: 472
+Modify Clicked
+Extracting email data...
+Extracted body length: 472
+Modify Clicked
+Extracting email data...
+Extracted body length: 472
+Modify Clicked
+Extracting email data...
+Extracted body length: 472
+Modify Clicked
+Extracting email data...
+Extracted body length: 472
+Generate Clicked
+Extracting email data...
+Extracted body length: 472
+Modify Clicked
+Extracting email data...
+Extracted body length: 472
+Modify Clicked
+Extracting email data...
+Extracted body length: 472
+Voice Button Processed
+Voice Start Triggered
+Voice Button Processed
+Voice Stop Triggered
+Final Voice: 
+Voice Button Processed
+Voice Start Triggered
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Final Voice: 
+Voice Error: no-speech
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice Error: no-speech
+Final Voice: 
+Voice End Detected. Speech: 
+Voice Error: no-speech
+Voice End Detected. Speech: 
+Voice End Detected. Speech: 
+Voice End Process: 
+Voice End Process: 
+Voice End Process: 
+Voice End Process: 
+Voice End Process: 
+Voice Stop Final: 
+Voice Error Backend: no-speech
+Voice Stop Final: 
+Voice Error Backend: no-speech
+Voice Stop Final: 

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Mail Agent</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Animated background -->
+    <div class="bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Header -->
+    <div class="header">
+      <div class="header-left">
+        <div class="logo-icon">🤖</div>
+        <div>
+          <h1>AI Mail Agent</h1>
+          <div class="header-subtitle" id="header-subtitle">Connecting...</div>
+        </div>
+      </div>
+      <div class="header-right">
+        <div id="status-indicator" class="status-indicator offline">
+          <div class="status-pulse"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Section -->
+    <div id="login-section" class="glass-card login-card">
+      <div class="login-icon">📧</div>
+      <h2>Welcome</h2>
+      <p>Connect your Gmail to start AI-powered email management</p>
+      <button id="login-btn" class="btn-glow">Sign in with Google</button>
+    </div>
+
+    <!-- Main Section -->
+    <div id="main-section" class="hidden">
+      <!-- Tabs -->
+      <div class="tab-bar">
+        <button class="tab-btn active" data-tab="inbox">
+          <span class="tab-icon">📥</span>
+          <span class="tab-label">Inbox</span>
+          <span id="inbox-badge" class="tab-badge hidden">0</span>
+        </button>
+        <button class="tab-btn" data-tab="labels">
+          <span class="tab-icon">🏷️</span>
+          <span class="tab-label">Labels</span>
+        </button>
+        <button class="tab-btn" data-tab="stats">
+          <span class="tab-icon">📊</span>
+          <span class="tab-label">Stats</span>
+        </button>
+      </div>
+
+      <!-- Tab: Inbox -->
+      <div id="tab-inbox" class="tab-panel active">
+        <div id="email-list" class="email-list">
+          <div class="empty-state">
+            <div class="empty-icon">📭</div>
+            <div>Loading emails...</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Labels -->
+      <div id="tab-labels" class="tab-panel">
+        <div id="label-list" class="label-list">
+          <div class="empty-state">
+            <div class="empty-icon">🏷️</div>
+            <div>Loading labels...</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Stats -->
+      <div id="tab-stats" class="tab-panel">
+        <div id="stats-content" class="stats-grid">
+          <div class="empty-state">
+            <div class="empty-icon">📊</div>
+            <div>Loading stats...</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Reply Modal -->
+    <div id="reply-modal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <div class="modal-card glass-card">
+        <div class="modal-header">
+          <h3 id="reply-subject">Reply</h3>
+          <button id="close-modal-btn" class="modal-close">✕</button>
+        </div>
+        <div id="reply-draft" class="reply-body"></div>
+        <div class="modal-buttons">
+          <button id="send-reply-btn" class="btn-glow btn-sm">✅ Send</button>
+          <button id="modify-reply-btn" class="btn-glass btn-sm">✍️ Modify</button>
+          <button id="voice-reply-btn" class="btn-glass btn-sm">🎙️ Voice</button>
+        </div>
+        <div id="modify-section" class="modify-section hidden">
+          <textarea id="modify-input" placeholder="e.g., Make it more formal, ask about salary..."></textarea>
+          <button id="regenerate-btn" class="btn-action btn-full">🔄 Regenerate Reply</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

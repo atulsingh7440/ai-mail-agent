@@ -1,0 +1,1134 @@
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Message replied: Hiring for GenAI for Mumbai Location
+Body: ok...
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏
+--- REPLY RESULT ---
+Reply: Hi Clarita,
+
+I came across your message regarding the hiring for GenAI in Mumbai. I'd love to learn 
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Cursor's New Model Beats Claude and Costs 86% Less
+Body: Welcome back! A code editor just outscored Anthropic's best model on coding…
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ 
+--- REPLY RESULT ---
+Reply: None
+Reason: Reply generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k81daqaefmxv25dxfzhbcw48` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99991, Requested 1584. Please try again in 22m40.8s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Cursor's New Model Beats Claude and Costs 86% Less
+Body: Welcome back! A code editor just outscored Anthropic's best model on coding…
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ 
+--- REPLY RESULT ---
+Reply: None
+Reason: Reply generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k81daqaefmxv25dxfzhbcw48` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99947, Requested 1584. Please try again in 22m2.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Cursor's New Model Beats Claude and Costs 86% Less
+Body: Welcome back! A code editor just outscored Anthropic's best model on coding…
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ 
+--- REPLY RESULT ---
+Reply: None
+Reason: Reply generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01k81daqaefmxv25dxfzhbcw48` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 99779, Requested 1584. Please try again in 19m37.632s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thanks for letting me know about the updates to your Privacy Policy. I've taken a
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi DataCamp Team,Thanks for letting me know about the updates to your Privacy Policy. I've taken a l
+--- MODIFY RESULT ---
+Reply: Hi DataCamp Team,
+Thanks for letting me know about the updates to your Privacy Policy. I've taken a 
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thank you for letting me know about the updates to your Privacy Policy. I appreci
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thank you for letting me know about the updates to your Privacy Policy. I appreci
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thank you for keeping me informed about the updates to your Privacy Policy. I app
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi DataCamp Team,Thank you for keeping me informed about the updates to your Privacy Policy. I appre
+--- MODIFY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thank you for keeping me informed about the updates to your Privacy Policy. I app
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thank you for letting me know about the updates to your Privacy Policy. I appreci
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thanks for letting me know about the updates to your Privacy Policy. I appreciate
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Updates to our Privacy Policy
+Body: Hi Atul,
+
+We've made updates to our Privacy Policy that we want to make you aware of.
+
+The most notable change is the addition of a new section on Artificial Intelligence and Emerging Technologies. Th
+--- REPLY RESULT ---
+Reply: Hi DataCamp Team,
+
+Thank you for reaching out and sharing the updates to your Privacy Policy. I appr
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Asia Mentorship Session
+Body: Download
+
+Dear Atul,
+
+
+
+
+Join Us: Asia Mentorship Session with Priyanka Kamath (April 4)
+
+We’re excited to invite you to a special Aspire Alumni Event – Asia Mentorship Session!
+
+
+
+
+ Date: April 4 
+
+ 
+--- REPLY RESULT ---
+Reply: Hi Aspire India Team,
+
+Thank you for inviting me to the Asia Mentorship Session with Priyanka Kamath
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Asia Mentorship Session
+Body: Download
+
+Dear Atul,
+
+
+
+
+Join Us: Asia Mentorship Session with Priyanka Kamath (April 4)
+
+We’re excited to invite you to a special Aspire Alumni Event – Asia Mentorship Session!
+
+
+
+
+ Date: April 4 
+
+ 
+--- REPLY RESULT ---
+Reply: Hi The Aspire India Team,
+
+Thanks for inviting me to the Asia Mentorship Session with Priyanka Kamat
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi The Aspire India Team,Thanks for inviting me to the Asia Mentorship Session with Priyanka Kamath.
+--- MODIFY RESULT ---
+Reply: Hi The Aspire India Team,
+
+Thanks for inviting me to the Asia Mentorship Session with Priyanka Kamat
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Cursor's New Model Beats Claude and Costs 86% Less
+Body: Welcome back! A code editor just outscored Anthropic's best model on coding…
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ 
+--- REPLY RESULT ---
+Reply: None
+Reason: This is an automated email that doesn't require a reply.
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Cursor's New Model Beats Claude and Costs 86% Less
+Body: Welcome back! A code editor just outscored Anthropic's best model on coding…
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ 
+--- REPLY RESULT ---
+Reply: None
+Reason: This is an automated email that doesn't require a reply.
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for the opportunity to complete the online coding assessment. I'm excited 
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short
+Current Reply: Hi Atul Singh,Thank you for the opportunity to complete the online coding assessment. I'm excited to
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for the opportunity to complete the online coding assessment. I'm excited 
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short tr mail
+Current Reply: Hi Atul Singh,Thank you for the opportunity to complete the online coding assessment. I'm excited to
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for the opportunity to complete the online coding assessment. I'm excited 
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short the reply
+Current Reply: Hi Atul Singh,Thank you for the opportunity to complete the online coding assessment. I'm excited to
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+Thank you for the opportunity to complete the online coding assessment. I'm excited t
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: can u short the reply
+Current Reply: Hi Atul Singh,Thank you for the opportunity to complete the online coding assessment. I'm excited to
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+Thank you for the opportunity to complete the online coding assessment. I'm excited t
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Amazon Hiring Team,
+
+Thank you for the opportunity to proceed to the next round. I'm looking forw
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short the reply
+Current Reply: Hi Amazon Hiring Team,Thank you for the opportunity to proceed to the next round. I'm looking forwar
+--- MODIFY RESULT ---
+Reply: Hi Amazon Hiring Team,
+
+Thank you for the opportunity to proceed to the next round. I'm looking forw
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: large reply
+Current Reply: Hi Amazon Hiring Team,Thank you for the opportunity to proceed to the next round. I'm looking forwar
+--- MODIFY RESULT ---
+Reply: Hi Amazon Hiring Team,
+
+Thank you for the opportunity to proceed to the next round. I'm looking forw
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: arajatulsingh@gmail.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi Atul Singh,Thank you for your enthusiasm about the Software Development Engineer position at Amaz
+--- MODIFY RESULT ---
+Reply: Hi Atul,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Amazon I
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short hte reply
+Current Reply: Hi Atul Singh,Thank you for your enthusiasm about the Software Development Engineer position at Amaz
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short  the reply
+Current Reply: Hi Atul Singh,Thank you for your enthusiasm about the Software Development Engineer position at Amaz
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+Thank you for your enthusiasm about the Software Development Engineer position at Ama
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: arajatulsingh@gmail.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: arajatulsingh@gmail.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi Atul Singh,Thank you for your enthusiasm about the Software Development Engineer position at Amaz
+--- MODIFY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: arajatulsingh@gmail.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: arajatulsingh@gmail.com
+Subject: Action Required: Complete Your Online Coding Assessment — Amazon SDE Hiring 2026
+Body: Hi Amazon Hiring Team,
+
+Thank you for considering my application and for the opportunity to proceed to the next round. I'm excited about the Software Development Engineer position at Amazon India and 
+--- REPLY RESULT ---
+Reply: Hi Atul Singh,
+
+Thank you for your enthusiasm about the Software Development Engineer position at Am
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Jio
+Body: Hi Rajni,
+
+I'm excited to share more about the Gen AI role with you. The position is with Jio, and we're looking for someone to lead our AI initiatives. I'd be happy to set up a call to discuss the jo
+--- REPLY RESULT ---
+Reply: Hi Atul,
+
+Thank you for reaching out. I'm intrigued by the Gen AI role at Jio and would love to lear
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: h
+Current Reply: Hi Atul,Thank you for reaching out. I'm intrigued by the Gen AI role at Jio and would love to learn 
+--- MODIFY RESULT ---
+Reply: Hi Atul,
+
+Thank you for reaching out. I'm intrigued by the Gen AI role at Jio and would love to lear
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: atulsinghbk7@gmail.com
+Subject: Jio
+Body: Hi Rajni,
+
+I'm excited to share more about the Gen AI role with you. The position is with Jio, and we're looking for someone to lead our AI initiatives. I'd be happy to set up a call to discuss the jo
+--- REPLY RESULT ---
+Reply: Hi Atul,
+
+Thanks for reaching out about the Gen AI role at Jio. I'm intrigued by the opportunity to 
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: atulsinghbk7@gmail.com
+Subject: Jio
+Body: Hi Rajni,
+
+I'm excited to share more about the Gen AI role with you. The position is with Jio, and we're looking for someone to lead our AI initiatives. I'd be happy to set up a call to discuss the jo
+--- REPLY RESULT ---
+Reply: Hi Atul,
+
+Thanks for reaching out about the Gen AI role at Jio. I'm intrigued by the opportunity and
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: atulsinghbk7@gmail.com
+Subject: Jio
+Body: Hi Rajni,
+
+I'm excited to share more about the Gen AI role with you. The position is with Jio, and we're looking for someone to lead our AI initiatives. I'd be happy to set up a call to discuss the jo
+--- REPLY RESULT ---
+Reply: Hi Atul,
+
+Thank you so much for reaching out and sharing more about the Gen AI role at Jio. I'm real
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: sort it
+Current Reply: Hi Atul,Thank you so much for reaching out and sharing more about the Gen AI role at Jio. I'm really
+--- MODIFY RESULT ---
+Reply: Hi Atul,
+
+Thank you so much for reaching out and sharing more about the Gen AI role at Jio. I'm real
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: shrot it
+Current Reply: Hi Atul,Thank you so much for reaching out and sharing more about the Gen AI role at Jio. I'm really
+--- MODIFY RESULT ---
+Reply: Hi Atul,
+Thank you for sharing more about the Gen AI role at Jio. I'm excited about the opportunity.
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: No Subject
+Body: Conversations
+Primary
+Promotions
+Programs Aspire Institute — Supporting One Another Across the Aspire Community
+Social
+Updates
+Google, Draft
+2
+AI/Security Alert
+Security alert
+ - 
+Hello, I received a 
+--- REPLY RESULT ---
+Reply: Hi Clarita,
+
+Thank you for reaching out about the GenAI position for the Mumbai location. I'm excite
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Inquiry Before My Arrival on Friday
+Body: Hello Subham,
+
+I'm not sure what kind of information you're looking for, but I can tell you that I'm not involved in any activities that involve soliciting or promoting illegal services. If you have a
+--- REPLY RESULT ---
+Reply: Hi Thomas,
+
+I understand you're looking for some information about Thailand. I'm not aware of any sp
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi Thomas,I understand you're looking for some information about Thailand. I'm not aware of any spec
+--- MODIFY RESULT ---
+Reply: Hi Thomas,
+
+I can suggest some general tourist information and recommendations if you're interested.
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Ollama 0.18 - Ollama is now an official provider for OpenClaw
+Body: Download
+
+
+Ollama is now an official provider for OpenClaw. This means Ollama can now be selected directly through OpenClaw's onboarding. 
+
+
+ 
+
+
+openclaw onboard --auth-choice ollama
+
+
+ 
+
+
+Download
+
+
+
+--- REPLY RESULT ---
+Reply: Hi Ollama Team,
+
+Thanks for the update on becoming an official provider for OpenClaw. I'm intrigued 
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Hackathon Launch: Measuring Progress Toward AGI: Cognitive Abilities
+Body: Hi ATUL SINGH,
+
+Artificial General Intelligence (AGI) could transform science and help solve some of humanity’s biggest challenges but measuring progress toward it remains difficult.
+
+Today’s AI model
+--- REPLY RESULT ---
+Reply: Hi Martyna,
+
+Thank you for reaching out about the Hackathon Launch: Measuring Progress Toward AGI: C
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Hackathon Launch: Measuring Progress Toward AGI: Cognitive Abilities
+Body: Hi ATUL SINGH,
+
+Artificial General Intelligence (AGI) could transform science and help solve some of humanity’s biggest challenges but measuring progress toward it remains difficult.
+
+Today’s AI model
+--- REPLY RESULT ---
+Reply: Hi Martyna,
+
+Thank you for reaching out about the Hackathon Launch: Measuring Progress Toward AGI: C
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Hackathon Launch: Measuring Progress Toward AGI: Cognitive Abilities
+Body: Hi ATUL SINGH,
+
+Artificial General Intelligence (AGI) could transform science and help solve some of humanity’s biggest challenges but measuring progress toward it remains difficult.
+
+Today’s AI model
+--- REPLY RESULT ---
+Reply: Hi Martyna,
+
+Thanks for reaching out and sharing this exciting opportunity. I'm intrigued by the ide
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Message replied: Hiring for GenAI for Mumbai Location
+Body: ok...
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏
+--- REPLY RESULT ---
+Reply: Hi Clarita,
+
+I appreciate the message, but I'm not sure what this is in response to. Could you pleas
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi Clarita,I appreciate the message, but I'm not sure what this is in response to. Could you please 
+--- MODIFY RESULT ---
+Reply: Hi Clarita,
+I appreciate the message, but I'm not sure what this is in response to. Could you please
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: make larger reply
+Current Reply: Hi Clarita,I appreciate the message, but I'm not sure what this is in response to. Could you please 
+--- MODIFY RESULT ---
+Reply: Hi Clarita,
+
+I appreciate the message, but I'm not sure what this is in response to. Could you pleas
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Message replied: Hiring for GenAI for Mumbai Location
+Body: ok...
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏
+--- REPLY RESULT ---
+Reply: Hi Clarita,
+
+I'm not sure what prompted this message, but I wanted to clarify that I didn't send any
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Solving Humanity’s Biggest Challenges with Agentic AI
+Body: Namaste from Cloud
+
+Monthly News from Google Cloud India.
+
+
+
+Hi Atul,
+
+
+Welcome back. This edition is dedicated to 'The New Way to Cloud'—your strategic workbook for the next wave of Enterprise transf
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hello Cloud Team,
+
+Thank you for the newsletter and sharing the exciting developments in Google Clou
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: no-reply@accounts.google.com
+Subject: Solving Humanity’s Biggest Challenges with Agentic AI
+Body: Namaste from Cloud
+
+Monthly News from Google Cloud India.
+
+
+
+Hi Atul,
+
+
+Welcome back. This edition is dedicated to 'The New Way to Cloud'—your strategic workbook for the next wave of Enterprise transf
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Cloud Team,
+
+Thanks for the update on the latest developments in Google Cloud India. I appreciate
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short the reply
+Current Reply: Hi Cloud Team,Thanks for the update on the latest developments in Google Cloud India. I appreciate t
+--- MODIFY RESULT ---
+Reply: Hi Cloud Team,
+
+Thanks for the update on the latest developments in Google Cloud India. I appreciate
+Reason: 
+
+--- GMAIL VOICE ---
+Transcript: Thank you.
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Thank you.
+Best regards,
+ATUL SINGH
+
+--- GMAIL VOICE ---
+Transcript: you
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Hi there,
+
+I'm so sorry to hear about the loss of your grandmother. Please know that you and your fa
+
+--- GMAIL VOICE ---
+Transcript: .
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: I'm looking forward to it.
+Atul Singh
+
+--- GMAIL VOICE ---
+Transcript: Thank you.
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Thank you.
+
+Best regards,
+Atul Singh
+
+--- GMAIL VOICE ---
+Transcript: you
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Hi,
+
+I'm so sorry to hear that you're going through a tough time. My heart goes out to you during th
+
+--- MODIFY REQUEST ---
+Instruction: lengthy mail
+Current Reply: Hi,I'm so sorry to hear that you're going through a tough time. My heart goes out to you during this
+--- MODIFY RESULT ---
+Reply: Hi Thomas,
+
+I'm so sorry to hear that you're going through a tough time. My heart goes out to you du
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: newsletters-noreply@linkedin.com
+Subject: Inquiry Before My Arrival on Friday
+Body: Hello Subham,
+
+I'm not sure what kind of information you're looking for, but I can tell you that I'm not involved in any activities that involve soliciting or promoting illegal services. If you have a
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Thomas,
+
+Thank you for reaching out. I'm not able to assist with your request. If you're looking 
+Reason: 
+
+--- GMAIL VOICE ---
+Transcript: .
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Hi,
+
+I'm looking forward to hearing back from you. Please let me know when we can catch up.
+
+Best re
+
+--- GENERATE REQUEST ---
+Sender: groups-noreply@linkedin.com
+Subject: Atul, start a conversation with your new connection, Arpit
+Body: See Arpit’s connections, experience, and more
+͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏  ͏ ͏ ͏ ͏
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Arpit,
+
+Thanks for accepting my invitation. I'm looking forward to starting a conversation with y
+Reason: 
+
+--- GMAIL VOICE ---
+Transcript: .
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: 
+Atul Singh
+
+--- GMAIL VOICE ---
+Transcript: .
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: I'm looking forward to it.
+Best regards,
+ATUL SINGH
+
+--- GENERATE REQUEST ---
+Sender: 1subham09876@gmail.com
+Subject: For leave approval
+Body: Hi, 
+Sir please approve my leave request of today , because of emergency, I am unable to come today 
+Thanks 
+Subham
+
+
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Subham,
+
+Thank you for reaching out. I'm sorry to hear about the emergency. I'll review your leav
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: lengty
+Current Reply: Hi Subham,Thank you for reaching out. I'm sorry to hear about the emergency. I'll review your leave 
+--- MODIFY RESULT ---
+Reply: Hi Subham,
+
+Thank you for reaching out. I'm sorry to hear about the emergency. I'll review your leav
+Reason: 
+
+--- GMAIL VOICE ---
+Transcript: .
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Hi,
+
+Thank you for letting me know. I'll take care of it.
+
+Best regards,
+ATUL SINGH
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: URGENT: Q3 Invoice Discrepancy & Project Orion Scheduling
+Body: Hi there,
+
+I hope this email finds you well.
+
+I’m reaching out because we have a critical issue with the Q3 invoice (INV-8932) that was sent over this morning. It appears the consulting hours for the 
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Alex,
+
+Thanks for reaching out about the Q3 invoice discrepancy. I've escalated this to our finan
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Invitation for 2nd Round Interview & Technical Assessment - Senior AI Engine
+Body: Hi Alex,
+
+Thank you for taking the time to speak with our engineering team last week. We were very impressed with your background in machine learning and your approach to building scalable systems.
+
+W
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Jordan,
+
+Thank you so much for the invitation to the second-round interview and technical assessm
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Invitation for 2nd Round Interview & Technical Assessment - Senior AI Engine
+Body: Hi Alex,
+
+Thank you for taking the time to speak with our engineering team last week. We were very impressed with your background in machine learning and your approach to building scalable systems.
+
+W
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Jordan,
+
+Thank you for extending the invitation to the second-round interview and technical asses
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Invitation for 2nd Round Interview & Technical Assessment - Senior AI Engine
+Body: Hi Alex,
+
+Thank you for taking the time to speak with our engineering team last week. We were very impressed with your background in machine learning and your approach to building scalable systems.
+
+W
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Jordan,
+
+Thank you for extending the invitation to the second-round interview for the Senior AI E
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Invitation for 2nd Round Interview & Technical Assessment - Senior AI Engine
+Body: Hi Alex,
+
+Thank you for taking the time to speak with our engineering team last week. We were very impressed with your background in machine learning and your approach to building scalable systems.
+
+W
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Jordan,
+
+Thank you for the invitation to the second-round virtual interview for the Senior AI Eng
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Invitation for 2nd Round Interview & Technical Assessment - Senior AI Engine
+Body: Hi Alex,
+
+Thank you for taking the time to speak with our engineering team last week. We were very impressed with your background in machine learning and your approach to building scalable systems.
+
+W
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Jordan,
+
+Thank you for the invitation to the second-round virtual interview. I'm excited to dive 
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Invitation for 2nd Round Interview & Technical Assessment - Senior AI Engine
+Body: Hi Alex,
+
+Thank you for taking the time to speak with our engineering team last week. We were very impressed with your background in machine learning and your approach to building scalable systems.
+
+W
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Jordan,
+
+Thank you for inviting me to the second-round virtual interview. I'm excited to dive dee
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Re: Booking Confirmation on IRCTC, Train: 21125, 24-Mar-2026, 3E, FTD - GWL
+Body: On Thu, Mar 19, 2026 at 1:08 PM <ticketadmin@irctc.co.in> wrote:
+
+This is a system generated mail. Please do not reply to this email ID. (1) Call our 24-hour Customer Care (2) For IRCTC related querie
+Instruction: None
+--- REPLY RESULT ---
+Reply: Dear Ticket Admin,
+
+Thank you for the confirmation. I've taken note of my booking details and will m
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Re: Secure your Card by Managing International Access
+Body: On Wed, Mar 4, 2026 at 12:00 PM ICICI Bank <services@custcomm.icicibank.com> wrote:
+
+
+
+Stay Alert, Stay Protected
+
+Control International Card Usage
+
+
+
+
+ 
+
+Dear Atul Singh,
+
+Ensure maximum safety of yo
+Instruction: None
+--- REPLY RESULT ---
+Reply: Dear ICICI Bank Team,
+
+Thank you for the security alert and tips to stay protected from unauthorized
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Re: Secure your Card by Managing International Access
+Body: On Wed, Mar 4, 2026 at 12:00 PM ICICI Bank <services@custcomm.icicibank.com> wrote:
+
+
+
+Stay Alert, Stay Protected
+
+Control International Card Usage
+
+
+
+
+ 
+
+Dear Atul Singh,
+
+Ensure maximum safety of yo
+Instruction: None
+--- REPLY RESULT ---
+Reply: Dear Atul Singh,
+
+Thank you for reaching out to me about the security of my ICICI Bank Credit Card. 
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Re: Secure your Card by Managing International Access
+Body: On Wed, Mar 4, 2026 at 12:00 PM ICICI Bank <services@custcomm.icicibank.com> wrote:
+
+
+
+Stay Alert, Stay Protected
+
+Control International Card Usage
+
+
+
+
+ 
+
+Dear Atul Singh,
+
+Ensure maximum safety of yo
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Atul,
+
+Thank you for the ICICI Bank security alert. I'll make sure to keep my international usage
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: meeatulsingh@gmail.com
+Subject: Re: Secure your Card by Managing International Access
+Body: On Wed, Mar 4, 2026 at 12:00 PM ICICI Bank <services@custcomm.icicibank.com> wrote:
+
+
+
+Stay Alert, Stay Protected
+
+Control International Card Usage
+
+
+
+
+ 
+
+Dear Atul Singh,
+
+Ensure maximum safety of yo
+Instruction: None
+--- REPLY RESULT ---
+Reply: Dear Atul Singh,
+
+Thank you for the notification about securing my ICICI Bank Credit Card. I appreci
+Reason: 
+
+--- MARK REPLIED REQUEST ---
+Raw Sender: meeatulsingh@gmail.com
+Search Sender: meeatulsingh@gmail.com
+Raw Subject: Re: Secure your Card by Managing International Access
+  -> NO Sender match: DB Sender marketing@engage.canva.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender invitations@linkedin.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender sarah@pdffiller.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender noreply@glassdoor.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender hello@ollama.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender hello@ollama.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender no-reply@accounts.google.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender no-reply@accounts.google.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender atulsingh7440@gmail.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender no_reply@email.heygen.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender fastforward.sales@naukri.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender team@reply.datacamp.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender indiaprograms@aspireleaders.org vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender invitations@linkedin.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender fastforward.sales@naukri.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender atulsingh7440@gmail.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender no-reply@accounts.google.com vs Search meeatulsingh@gmail.com
+  -> NO Sender match: DB Sender no-reply@accounts.google.com vs Search meeatulsingh@gmail.com
+  -> Sender match! DB Subject: Secure your Card by Managing International Access | Req Subject: Secure your Card by Managing International Access
+    -> Full match found: DB Email ID 145
+
+--- GENERATE REQUEST ---
+Sender: donotreply@jobalert.indeed.com
+Subject: Nutanix is hiring for MTS 2 - Backend, microservices + 21 new work from home ₹15,00,000 jobs 
+Body: 21 new work from home ₹15,00,000 vacancies
+
+
+
+Refined by: Bachelor's degree, Information Technology, Education
+
+
+
+
+These job ads match your saved job alert ¹
+
+
+ 
+
+
+MTS 2 - Backend, microservices
+
+
+Nut
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hello,
+
+Thank you for reaching out with these job opportunities. I appreciate you sending me job ale
+Reason: 
+
+--- GENERATE REQUEST ---
+Sender: donotreply@jobalert.indeed.com
+Subject: Nutanix is hiring for MTS 2 - Backend, microservices + 21 new work from home ₹15,00,000 jobs 
+Body: 21 new work from home ₹15,00,000 vacancies
+
+
+
+Refined by: Bachelor's degree, Information Technology, Education
+
+
+
+
+These job ads match your saved job alert ¹
+
+
+ 
+
+
+MTS 2 - Backend, microservices
+
+
+Nut
+Instruction: None
+--- REPLY RESULT ---
+Reply: Hi Indeed Job Alert Team,
+
+Thanks for sending me these job alerts. I appreciate the effort you put i
+Reason: 
+
+--- MODIFY REQUEST ---
+Instruction: short it
+Current Reply: Hi Indeed Job Alert Team,Thanks for sending me these job alerts. I appreciate the effort you put int
+--- MODIFY RESULT ---
+Reply: Hi Indeed Job Alert Team,
+
+Thanks for sending me these job alerts. I appreciate the effort you put i
+Reason: 
+
+--- GMAIL VOICE ---
+Transcript: .
+Current Reply: EMPTY
+--- GMAIL VOICE RESULT ---
+Reply: Hi ATUL SINGH,
+
+I'm looking forward to hearing from you. Please feel free to reach out whenever you'

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Mail Agent — Voice Reply</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, sans-serif;
+      background: #070b18;
+      color: #e2e8f0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      max-width: 480px;
+      width: 100%;
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 24px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #6366f1, #3b82f6, #06b6d4);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 13px;
+      color: #64748b;
+      margin-bottom: 40px;
+    }
+
+    /* ===== RECORD BUTTON ===== */
+    .mic-btn {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      font-size: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      transition: all 0.3s;
+      position: relative;
+    }
+
+    .mic-btn.idle {
+      background: linear-gradient(135deg, #6366f1, #3b82f6);
+      box-shadow: 0 4px 30px rgba(99, 102, 241, 0.4);
+    }
+
+    .mic-btn.idle:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 40px rgba(99, 102, 241, 0.6);
+    }
+
+    .mic-btn.recording {
+      background: linear-gradient(135deg, #ef4444, #f97316);
+      box-shadow: 0 4px 30px rgba(239, 68, 68, 0.4);
+      animation: pulse-record 1.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse-record {
+      0%, 100% { transform: scale(1); box-shadow: 0 4px 30px rgba(239, 68, 68, 0.4); }
+      50% { transform: scale(1.08); box-shadow: 0 8px 50px rgba(239, 68, 68, 0.6); }
+    }
+
+    /* ===== WAVEFORM ===== */
+    .waveform {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      height: 60px;
+      margin-bottom: 16px;
+    }
+
+    .wave-bar {
+      width: 4px;
+      border-radius: 4px;
+      background: linear-gradient(180deg, #6366f1, #3b82f6);
+      animation: wave 0.8s ease-in-out infinite;
+    }
+
+    .wave-bar:nth-child(1) { animation-delay: 0s; }
+    .wave-bar:nth-child(2) { animation-delay: 0.1s; }
+    .wave-bar:nth-child(3) { animation-delay: 0.2s; }
+    .wave-bar:nth-child(4) { animation-delay: 0.3s; }
+    .wave-bar:nth-child(5) { animation-delay: 0.4s; }
+    .wave-bar:nth-child(6) { animation-delay: 0.5s; }
+    .wave-bar:nth-child(7) { animation-delay: 0.4s; }
+    .wave-bar:nth-child(8) { animation-delay: 0.3s; }
+    .wave-bar:nth-child(9) { animation-delay: 0.2s; }
+    .wave-bar:nth-child(10) { animation-delay: 0.1s; }
+    .wave-bar:nth-child(11) { animation-delay: 0s; }
+
+    @keyframes wave {
+      0%, 100% { height: 8px; opacity: 0.4; }
+      50% { height: 40px; opacity: 1; }
+    }
+
+    .waveform.stopped .wave-bar {
+      animation: none;
+      height: 4px;
+      opacity: 0.2;
+    }
+
+    /* ===== STATUS TEXT ===== */
+    .status-text {
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .timer {
+      font-size: 28px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: #94a3b8;
+      margin-bottom: 24px;
+    }
+
+    .hint {
+      font-size: 12px;
+      color: #475569;
+      margin-bottom: 24px;
+    }
+
+    /* ===== PROCESSING ===== */
+    .spinner {
+      width: 48px;
+      height: 48px;
+      border: 3px solid rgba(99, 102, 241, 0.2);
+      border-top-color: #6366f1;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin: 0 auto 20px;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* ===== RESULT ===== */
+    .result-card {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 20px;
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .result-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #818cf8;
+      margin-bottom: 10px;
+    }
+
+    .result-reply {
+      font-size: 14px;
+      line-height: 1.7;
+      white-space: pre-wrap;
+      color: #e2e8f0;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn-row {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #6366f1, #3b82f6);
+      color: white;
+      box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 30px rgba(99, 102, 241, 0.5);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .btn-danger {
+      background: rgba(239, 68, 68, 0.15);
+      color: #f87171;
+      border: 1px solid rgba(239, 68, 68, 0.2);
+    }
+
+    .btn-danger:hover {
+      background: rgba(239, 68, 68, 0.25);
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🎙️ Voice Reply</h2>
+    <p class="subtitle">Speak your instruction in any language</p>
+
+    <!-- IDLE STATE -->
+    <div id="idle-section">
+      <button id="mic-btn" class="mic-btn idle">🎙️</button>
+      <div class="status-text">Tap to start recording</div>
+      <div class="hint">Speak in Hindi, English, or any language — AI understands all</div>
+    </div>
+
+    <!-- RECORDING STATE -->
+    <div id="recording-section" class="hidden">
+      <button id="stop-btn" class="mic-btn recording">⏹️</button>
+      <div class="waveform" id="waveform">
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+        <div class="wave-bar"></div>
+      </div>
+      <div class="status-text" style="color:#f87171">Recording...</div>
+      <div class="timer" id="timer">00:00</div>
+      <div class="hint">Tap the button to stop</div>
+    </div>
+
+    <!-- PROCESSING STATE -->
+    <div id="processing-section" class="hidden">
+      <div class="spinner"></div>
+      <div class="status-text">Processing your voice...</div>
+      <div class="hint">Transcribing → Understanding → Generating reply</div>
+    </div>
+
+    <!-- RESULT STATE -->
+    <div id="result-section" class="hidden">
+      <div class="result-card">
+        <div class="result-label">✉️ Generated Reply</div>
+        <div class="result-reply" id="reply-text"></div>
+      </div>
+      <div class="btn-row">
+        <button id="send-btn" class="btn btn-primary">✅ Send</button>
+        <button id="retry-btn" class="btn btn-secondary">🎙️ Re-record</button>
+        <button id="close-btn" class="btn btn-danger">✕ Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="voice.js"></script>
+</body>
+</html>

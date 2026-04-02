@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Authentication Successful</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            max-width: 400px;
+        }
+        .success-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 1rem;
+        }
+        p {
+            color: #666;
+            margin-bottom: 1.5rem;
+        }
+        .close-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .close-btn:hover {
+            background: #5a6fd8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">✅</div>
+        <h1>Authentication Successful!</h1>
+        <p>Your Gmail account has been connected successfully.</p>
+        <p>You can now close this tab and return to the extension.</p>
+        <button class="close-btn" onclick="window.close()">Close Tab</button>
+    </div>
+
+    <script>
+        // Communicate success back to the extension
+        const userData = {{ user_data | safe }};
+        
+        // Store user data in localStorage for the extension to pick up
+        localStorage.setItem('ai_mail_agent_user', JSON.stringify(userData));
+        
+        // Try to communicate with the extension via postMessage
+        try {
+            window.opener.postMessage({
+                type: 'AUTH_SUCCESS',
+                user: userData
+            }, '*');
+        } catch (e) {
+            // Window might be closed, that's okay
+            console.log('Could not communicate with opener:', e);
+        }
+        
+        // Auto-close after 3 seconds
+        setTimeout(() => {
+            window.close();
+        }, 3000);
+    </script>
+</body>
+</html>

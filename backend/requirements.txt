@@ -1,0 +1,32 @@
+# Web Framework
+fastapi==0.115.6
+uvicorn==0.34.0
+
+# Templates
+jinja2==3.1.4
+
+# Google OAuth + Gmail API
+google-auth==2.37.0
+google-auth-oauthlib==1.2.1
+google-api-python-client==2.159.0
+
+# AI / LLM
+groq==0.15.0
+
+# Database
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+
+# Telegram Bot
+python-telegram-bot==21.9
+
+# Email parsing
+beautifulsoup4==4.12.3
+
+# Environment variables
+python-dotenv==1.0.1
+
+# HTTP client
+httpx==0.28.1
+
+# CORS (for extension to talk to backend)
