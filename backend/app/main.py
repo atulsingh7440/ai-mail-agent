@@ -13,7 +13,7 @@ from app.services.telegram_bot import create_bot_application
 from app.services.polling_service import polling_loop
 from app.routes.voice import router as voice_router
 import asyncio
-
+import uvicorn
 # WHY store bot globally?
 # We need to access it in lifespan (start/stop).
 telegram_bot = None
